@@ -1,0 +1,214 @@
+.body, html {
+    padding: 0;
+    margin: 0;
+    font-family: "Dela Gothic One", sans-serif;
+}
+* {
+    box-sizing: border-box; 
+}
+
+.header { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 88px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 9999px;
+    gap: 10px;
+}
+
+.btn1 {
+    border: 2px solid black;
+    width: 128px;
+    height: 40px;
+    border-color: #000;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.btn1:active {
+    background-color: #000;
+    transition: 1s;
+}
+
+.btn2 {
+    width: 246px;
+    height: 40px;
+    background-color: #000;
+    color: #fff;
+    cursor: pointer;
+}
+
+.btn2:active {
+    background-color: #fff;
+    transition: 1s;
+}
+
+.logo_word {
+    font-size: 24px;
+    color: #FF9130;
+    margin-left: 35px;
+}
+
+.main_title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #FF9130;
+    color: #fff;
+    padding: 24px 24px 24px 24px;
+    height: 200px;
+    width: 1320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 24px;
+    font-size: 64px;
+    margin-left: 30px;
+}
+
+.description {
+    width: 1320px;
+    height: 240px;
+    border: 1px solid #EEEEEE;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 12px;
+}
+
+.information {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 15px;
+    width: 50%;
+    border-left: 1px solid #EEEEEE;
+}
+
+.inf_title {
+    color: #FF9130;
+    font-family: inter;
+    font-style: Bold;
+    font-size: 20px;
+}
+.inf_text {
+    font-family: inter;
+}
+
+.ava {
+    height: 120px;
+    width: 120px;
+    margin-top: 20px;
+    margin-left: 20px;
+    border-radius: 50%;
+}
+
+.profile_top {
+    display: flex;
+    gap: 20px;
+    font-family: inter;
+}
+
+.profile_down {
+    margin-left: 20px;
+    font-family: inter;
+}
+
+.tools {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    
+}
+
+.tool_and_input {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.tool {
+    background-color: #A7AEB833;
+    width: 100px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;    
+}
+
+.footer {
+    margin-top: 40px;
+    border-top: 1px solid #EEEEEE;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    font-family: inter;
+    margin-right: 20px;
+}
+
+.link {
+    color: #A8A8A8;
+    text-decoration: none;
+}
+
+.name_change {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.change {
+    display: flex;
+    align-items: center;
+    color: #FF9130;
+}
+
+.input_name {
+    height: 30px;
+    display: none;
+    gap: 0px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.inp {
+    background-color: #A7AEB833;
+    border: none;
+}
+.save {
+    border: none;
+    cursor: pointer;
+    transition: 1s;
+    background-color: #FF9130;
+}
+
+.input_tool {
+    display: flex;
+    height: 30px;
+    gap: 0px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.plus {
+    border: none;
+    cursor: pointer;
+    transition: 1s;
+    background-color: #FF9130;
+}
+
